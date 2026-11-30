@@ -28,7 +28,7 @@ const Brad = {
   code: ["💻 JavaScript", "🐍 Python", "🐘 PHP", "🎯 Dart", "➕ C++"],
   tools: ["🐍⛎ Python", "🧩 Svelte", "⚛️ React", "🌐 Node.js", "🚂 Express.js", "🔥 Firebase", "🎨 TailwindCSS", "📱 Flutter"],
   pipeLine: ["🌱 MERN", "☁️ Serverless", "🤖 AI-driven Apps"],
-  hobbies: ["🎬 Video Editing", "🎨 UI/UX Design", "🚴 Cycling", "✍️ Writing Blogs", "👽 Watching Some Sci-Fi shi!"]
+  hobbies: ["🎬 Video Editing and animating stuff", "🎨 UI/UX /Graphic Design", "🚴 Cycling", "taking adventure time like walks","✍️ Writing Blogs", "👽 Watching Some Sci-Fi shi!"]
 };
 
 
@@ -40,7 +40,7 @@ const Brad = {
 - Developed a **Telegram Bot** that auto-generates YouTube Shorts 🎥  
 - Experimenting with **Renewable Energy** to manifest my full alchemy power⚡  
 - Collaborated with peers on **resume builder tools** (Svelte + Firebase) 📄  
-- Cybersecurity researcher — exploring AI parallels to **Jarvis & Ultron** 🤖  
+- Cybersecurity researcher — exploring AI parallels to **Jarvis & Ultron & Claude & Mythos** 🤖  
 
 
 ---
