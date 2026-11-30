@@ -38,7 +38,7 @@ const Brad = {
 - Built a **Petition & Gig Platform** with real-time comments and making pledges 🔍  
 - Working on a **PDF → Audiobook Converter** using Firebase + AI 🎧  
 - Developed a **Telegram Bot** that auto-generates YouTube Shorts 🎥  
-- Experimenting with **Pedal-Powered Charging Chair** for off-grid communities ⚡  
+- Experimenting with **Renewable Energy** to manifest my full alchemy power⚡  
 - Collaborated with peers on **resume builder tools** (Svelte + Firebase) 📄  
 - Cybersecurity researcher — exploring AI parallels to **Jarvis & Ultron** 🤖  
 
